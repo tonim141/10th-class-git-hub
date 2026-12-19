@@ -1,0 +1,9 @@
+nav li{
+    list-style: none;
+    display: inline;
+    margin: 20px;
+}
+nav li a{
+   
+    text-decoration: none;
+}
